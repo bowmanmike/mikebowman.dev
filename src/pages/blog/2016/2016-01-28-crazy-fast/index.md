@@ -22,12 +22,13 @@ fixed itself in the same way it somehow broke itself. Check it out
 [here](https://immense-peak-73305.herokuapp.com/). It’s a super simple photo
 sharing site. You can post photos (though unfortunately only from other URLs at
 the moment), and anyone can look at them. Currently it’s filled with funny
-placeholder images from this family of websites I stumbled across
-([FillMurray](http://fillmurray.com), [PlaceCage](http://placecage.com),
-[StevenSeGallery](http://stevensegallery.com)). It seemed like a good way to
-populate a database I was using to learn with. So go ahead, add some fun
-pictures. Someday you’ll be able to write comments on them (hopefully), and
-someday it won’t look like a book report from grade 7 (when I get around to
+placeholder images from this family of websites I stumbled across (FillMurray,
+PlaceCage , StevenSeGallery) (_Edit_ As of December 2026, all three of these
+whimsical placeholder image sites are now either dead links, sketchy Russian
+sports betting sites, or sketchy sports streaming sites. _sigh_). It seemed like
+a good way to populate a database I was using to learn with. So go ahead, add
+some fun pictures. Someday you’ll be able to write comments on them (hopefully),
+and someday it won’t look like a book report from grade 7 (when I get around to
 spiffing it up a bit) (also hopefully).
 
 This week we started learning about [Rails](http://rubyonrails.org). Rails, as I
@@ -49,11 +50,11 @@ you’re introducing a possibility of “contamination.” Typos, brain farts, w
 have you. Rails takes a lot of the repetition out of building an app. Another
 common mantra is that programmers are lazy. I guess the two go hand in hand. But
 why would I spend all the time organizing all these boring, repetitive files,
-when someone else (a guy who was 25 at the time, [David Heinemeier
-Hansson](https://en.wikipedia.org/wiki/David_Heinemeier_Hansson)) has done all
-the work already, *and* made it available, free and open source? Rails lets you
-get straight to the business of building something functional, and get it done
-quickly. I’m sure it’s not a perfect system, but what is?
+when someone else (a guy who was 25 at the time,
+[David Heinemeier Hansson](https://en.wikipedia.org/wiki/David_Heinemeier_Hansson))
+has done all the work already, _and_ made it available, free and open source?
+Rails lets you get straight to the business of building something functional,
+and get it done quickly. I’m sure it’s not a perfect system, but what is?
 
 So that’s what we’ve done this week. We did an intro to Rails, an entire lesson
 on Forms — yes, they’re that important (did you know that if you open the
